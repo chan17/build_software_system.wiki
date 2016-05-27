@@ -1,0 +1,200 @@
+[root@financeweb etc]# ps -A
+  PID TTY          TIME CMD
+    1 ?        00:00:10 init
+    2 ?        00:00:00 kthreadd
+    3 ?        00:00:01 migration/0
+    4 ?        00:00:01 ksoftirqd/0
+    5 ?        00:00:00 stopper/0
+    6 ?        00:00:04 watchdog/0
+    7 ?        00:00:00 migration/1
+    8 ?        00:00:00 stopper/1
+    9 ?        00:00:02 ksoftirqd/1
+   10 ?        00:00:03 watchdog/1
+   11 ?        00:00:00 migration/2
+   12 ?        00:00:00 stopper/2
+   13 ?        00:00:01 ksoftirqd/2
+   14 ?        00:00:03 watchdog/2
+   15 ?        00:00:00 migration/3
+   16 ?        00:00:00 stopper/3
+   17 ?        00:00:01 ksoftirqd/3
+   18 ?        00:00:03 watchdog/3
+   19 ?        00:02:10 events/0
+   20 ?        00:01:41 events/1
+   21 ?        00:01:56 events/2
+   22 ?        00:02:10 events/3
+   23 ?        00:00:00 events/0
+   24 ?        00:00:00 events/1
+   25 ?        00:00:00 events/2
+   26 ?        00:00:00 events/3
+   27 ?        00:00:00 events_long/0
+   28 ?        00:00:00 events_long/1
+   29 ?        00:00:00 events_long/2
+   30 ?        00:00:00 events_long/3
+   31 ?        00:00:00 events_power_ef
+   32 ?        00:00:00 events_power_ef
+   33 ?        00:00:00 events_power_ef
+   34 ?        00:00:00 events_power_ef
+   35 ?        00:00:00 cgroup
+   36 ?        00:00:00 khelper
+   37 ?        00:00:00 netns
+   38 ?        00:00:00 async/mgr
+   39 ?        00:00:00 pm
+   40 ?        00:00:14 sync_supers
+   41 ?        00:00:17 bdi-default
+   42 ?        00:00:00 kintegrityd/0
+   43 ?        00:00:00 kintegrityd/1
+   44 ?        00:00:00 kintegrityd/2
+   45 ?        00:00:00 kintegrityd/3
+   46 ?        00:00:03 kblockd/0
+   47 ?        00:00:01 kblockd/1
+   48 ?        00:00:00 kblockd/2
+   49 ?        00:00:51 kblockd/3
+   50 ?        00:00:00 kacpid
+   51 ?        00:00:00 kacpi_notify
+   52 ?        00:00:00 kacpi_hotplug
+   53 ?        00:00:00 ata_aux
+   54 ?        00:00:00 ata_sff/0
+   55 ?        00:00:00 ata_sff/1
+   56 ?        00:00:00 ata_sff/2
+   57 ?        00:00:00 ata_sff/3
+   58 ?        00:00:00 ksuspend_usbd
+   59 ?        00:00:00 khubd
+   60 ?        00:00:00 kseriod
+   61 ?        00:00:00 md/0
+   62 ?        00:00:00 md/1
+   63 ?        00:00:00 md/2
+   64 ?        00:00:00 md/3
+   65 ?        00:00:00 md_misc/0
+   66 ?        00:00:00 md_misc/1
+   67 ?        00:00:00 md_misc/2
+   68 ?        00:00:00 md_misc/3
+   69 ?        00:00:00 linkwatch
+   71 ?        00:00:01 khungtaskd
+   72 ?        00:00:00 kswapd0
+   73 ?        00:00:00 ksmd
+   75 ?        00:00:00 aio/0
+   76 ?        00:00:00 aio/1
+   77 ?        00:00:00 aio/2
+   78 ?        00:00:00 aio/3
+   79 ?        00:00:00 crypto/0
+   80 ?        00:00:00 crypto/1
+   81 ?        00:00:00 crypto/2
+   82 ?        00:00:00 crypto/3
+   89 ?        00:00:00 kthrotld/0
+   90 ?        00:00:00 kthrotld/1
+   91 ?        00:00:00 kthrotld/2
+   92 ?        00:00:00 kthrotld/3
+   94 ?        00:00:00 kpsmoused
+   95 ?        00:00:00 usbhid_resumer
+   96 ?        00:00:00 deferwq
+  128 ?        00:00:00 kdmremove
+  129 ?        00:00:00 kstriped
+  292 ?        00:00:00 scsi_eh_0
+  293 ?        00:00:00 scsi_eh_1
+  296 ?        00:00:00 scsi_eh_2
+  297 ?        00:00:00 scsi_eh_3
+  458 ?        00:01:15 jbd2/sda2-8
+  459 ?        00:00:00 ext4-dio-unwrit
+  512 ?        00:00:31 flush-8:0
+  560 ?        00:00:00 udevd
+  918 ?        00:00:00 kipmi0
+ 1062 ?        00:00:02 kauditd
+ 1426 ?        00:00:07 auditd
+ 1448 ?        00:01:27 rsyslogd
+ 1495 ?        00:18:48 kondemand/0
+ 1496 ?        00:18:56 kondemand/1
+ 1497 ?        00:15:52 kondemand/2
+ 1499 ?        00:13:30 kondemand/3
+ 1539 ?        00:03:43 irqbalance
+ 1557 ?        00:00:03 rpcbind
+ 1579 ?        00:00:00 rpciod/0
+ 1580 ?        00:00:00 rpciod/1
+ 1581 ?        00:00:00 rpciod/2
+ 1582 ?        00:00:00 rpciod/3
+ 1589 ?        00:00:00 rpc.statd
+ 1623 ?        00:00:00 dbus-daemon
+ 1661 ?        00:00:00 acpid
+ 1674 ?        00:00:15 hald
+ 1675 ?        00:00:00 hald-runner
+ 1707 ?        00:00:00 hald-addon-inpu
+ 1717 ?        00:00:00 hald-addon-acpi
+ 1766 ?        00:00:00 rpc.rquotad
+ 1771 ?        00:00:00 rpc.mountd
+ 1777 ?        00:00:00 lockd
+ 1778 ?        00:00:01 nfsd4
+ 1779 ?        00:00:00 nfsd4_callbacks
+ 1780 ?        00:00:38 nfsd
+ 1781 ?        00:00:24 nfsd
+ 1782 ?        00:00:48 nfsd
+ 1783 ?        00:00:27 nfsd
+ 1784 ?        00:00:47 nfsd
+ 1785 ?        00:00:26 nfsd
+ 1786 ?        00:00:46 nfsd
+ 1787 ?        00:00:30 nfsd
+ 1816 ?        00:00:00 rpc.idmapd
+ 1922 ?        00:00:41 sshd
+ 1933 ?        00:00:00 xinetd
+ 1943 ?        00:00:00 mysqld_safe
+ 2200 ?        00:09:20 mysqld
+ 2306 ?        00:00:14 master
+ 2313 ?        00:00:02 qmgr
+ 2314 ?        00:50:26 redis-server
+ 2342 ?        00:00:00 abrtd
+ 2354 ?        00:00:19 crond
+ 2369 ?        00:00:00 atd
+ 2382 tty1     00:00:00 mingetty
+ 2384 tty2     00:00:00 mingetty
+ 2386 tty3     00:00:00 mingetty
+ 2388 tty4     00:00:00 mingetty
+ 2390 tty5     00:00:00 mingetty
+ 2392 tty6     00:00:00 mingetty
+ 2394 ?        00:00:00 udevd
+ 2395 ?        00:00:00 udevd
+ 2680 ?        00:01:37 php-fpm
+ 2782 ?        00:00:00 rsync.sh
+ 2783 ?        00:00:00 inotifywait
+ 2784 ?        00:00:04 rsync.sh
+ 6600 ?        00:01:33 php-fpm
+ 8263 ?        00:05:17 php-fpm
+17670 ?        00:00:37 php-fpm
+18421 ?        00:00:00 nginx
+18422 ?        00:00:01 nginx
+18423 ?        00:00:01 nginx
+18424 ?        00:00:01 nginx
+18426 ?        00:00:01 nginx
+18427 ?        00:00:01 nginx
+18428 ?        00:00:01 nginx
+18429 ?        00:00:01 nginx
+18430 ?        00:00:01 nginx
+18431 ?        00:00:01 nginx
+18432 ?        00:00:01 nginx
+18433 ?        00:00:01 nginx
+18434 ?        00:00:01 nginx
+18435 ?        00:00:01 nginx
+18436 ?        00:00:01 nginx
+18437 ?        00:00:02 nginx
+18438 ?        00:00:01 nginx
+18439 ?        00:00:01 nginx
+18440 ?        00:00:01 nginx
+18441 ?        00:00:01 nginx
+18442 ?        00:00:01 nginx
+18443 ?        00:00:01 nginx
+18444 ?        00:00:01 nginx
+18445 ?        00:00:01 nginx
+18446 ?        00:00:01 nginx
+18447 ?        00:00:01 nginx
+18448 ?        00:00:01 nginx
+18449 ?        00:00:01 nginx
+18450 ?        00:00:01 nginx
+18451 ?        00:00:02 nginx
+18452 ?        00:00:01 nginx
+18453 ?        00:00:01 nginx
+18454 ?        00:00:01 nginx
+21351 ?        00:00:00 pickup
+21367 ?        00:00:00 sshd
+21369 ?        00:00:00 sftp-server
+21412 ?        00:00:00 sshd
+21414 pts/2    00:00:00 bash
+21516 ?        00:00:00 sshd
+21518 pts/1    00:00:00 bash
+21570 pts/2    00:00:00 ps
